@@ -88,14 +88,66 @@ try {
         }
       },
 
-    ],
-    styles: {
-      header: {
-        fontSize: 22,
-        bold: true,
-        color: '#0056b3',
-        margin: [0, 0, 0, 15]
+      // Tercer cuadro de texto
+      {
+        style: 'pointBox',
+        table: {
+          widths: ['*'],
+          body: [[
+            {
+              fillColor: '#F7FAFC',
+              stack: [
+                { text: '3. Proyección hacia Realidades Abstractas y lo Potencial', style: 'pointTitle' },
+                { text: 'Se contempla la facultad del ser para dialogar con lo inobservable. La capacidad de formular hipótesis sobre el universo y cuestionar la propia existencia sitúa al individuo en una búsqueda constante. El ser no solo habita lo concreto, sino que trasciende al interactuar activamente con las infinitas posibilidades del saber.', style: 'pointText' }
+              ]
+            }
+          ]]
+        },
+        layout: {
+          hLineWidth: () => 1,
+          vLineWidth: () => 1,
+          hLineColor: () => '#E2E8F0',
+          vLineColor: () => '#E2E8F0'
+        }
+      },
+
+      // Conclusión
+      { text: 'SÍNTESIS Y CONCLUSIÓN', style: 'sectionHeader' },
+      {
+        text: 'En conclusión, la trascendencia hipotética del ser nos invita a comprender la existencia no como un hecho aislado, sino como un proceso dinámico y expansivo. La interacción entre la conciencia profunda, el legado informativo y la búsqueda de lo abstracto reafirma que la naturaleza humana posee una orientación permanente hacia aquello que trasciende su propia finitud.',
+        style: 'bodyText'
+      },
+
+      // Pie del documento cuadro final
+      { text: ' ', margin: [0, 5] },
+      {
+        table: {
+          widths: ['*'],
+          body: [[
+            {
+              fillColor: '#2B6CB0',
+              text: 'Documento generado automáticamente • Análisis • Node.js + pdfmake',
+              color: '#FFFFFF',
+              alignment: 'center',
+              fontSize: 9,
+              bold: true
+            }
+          ]]
+        },
+        layout: 'noBorders'
       }
+    ],
+
+    // Definición de estilos tipográficos y espacios
+    styles: {
+      category: { fontSize: 9, bold: true, color: '#4A5568', characterSpacing: 1.2 },
+      title: { fontSize: 21, bold: true, color: '#1A365D', margin: [0, 2, 0, 8] },
+      intro: { fontSize: 10, lineHeight: 1.35, color: '#2D3748', margin: [0, 0, 0, 10] },
+      sectionHeader: { fontSize: 11, bold: true, color: '#2B6CB0', characterSpacing: 0.8, margin: [0, 6, 0, 6] },
+      pointBox: { margin: [0, 0, 0, 8] },
+      pointTitle: { fontSize: 10.5, bold: true, color: '#1A365D', margin: [0, 0, 0, 3] },
+      pointText: { fontSize: 9.5, color: '#4A5568', lineHeight: 1.35 },
+      bodyText: { fontSize: 10, color: '#2D3748', lineHeight: 1.35 }
     }
   };
 
