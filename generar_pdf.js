@@ -28,14 +28,20 @@ try {
     content: [
       { text: 'Informe de tipo Filosofico', style: 'category' },
       { text: 'El ser y su tracendencia Hipotética', style: 'title' },
-      
+      { canvas: [
+        { type: 'line', x1: 0, y1: 0, x2: 505, y2: 0, lineWidth: 2, lineColor: '#053263' }
+      ] },
+
+      { text: ' ', margin: [0, 4] },
+    
+      // Esta parte es la introducción del informe, que explica el tema y el enfoque del análisis.
       {
-        ul: [
-          'Fácil de usar con estructuras en JavaScript.',
-          'Soporta estilos, tablas e imágenes.',
-          'Generación rápida y dinámica.'
-        ]
-      }
+        text: 'La indagación sobre el ser y su trascendencia constituye uno de los ejes más profundos de la filosofía. La mente humana ha intentado constantemente comprender si la existencia está circunscrita únicamente al margen biológico y temporal, o si posee una capacidad inherente para proyectarse hacia una realidad superior. Este informe analiza tres puntos clave sobre esta trascendencia desde una perspectiva hipotética.',
+        style: 'intro'
+      },
+
+      {text:'Puntos claves del analisis', style: 'sectionHeader'},
+
     ],
     styles: {
       header: {
