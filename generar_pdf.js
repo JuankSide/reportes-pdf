@@ -22,10 +22,13 @@ try {
 
   // 4. Definir la estructura del PDF
   const docDefinition = {
+    pageSize: 'A4',
+    pageMargins: [45, 45, 45, 45],
+
     content: [
-      { text: '¡Mi Primer Reporte en PDF!', style: 'header' },
-      'Este es un documento generado utilizando Node.js y la librería pdfmake.',
-      { text: 'Puntos clave del proyecto:', margin: [0, 15, 0, 5], bold: true },
+      { text: 'Informe de tipo Filosofico', style: 'category' },
+      { text: 'El ser y su tracendencia Hipotética', style: 'title' },
+      
       {
         ul: [
           'Fácil de usar con estructuras en JavaScript.',
