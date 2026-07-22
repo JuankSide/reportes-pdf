@@ -42,6 +42,52 @@ try {
 
       {text:'Puntos claves del analisis', style: 'sectionHeader'},
 
+      // Primer cuadro de texto 
+      {
+        style: 'pointBox',
+        table: {
+          widths: ['*'],
+          body: [[
+            {
+              fillColor: '#F7FAFC',
+              stack: [
+                { text: '1. La Conciencia como Dimensión Metafísica', style: 'pointTitle' },
+                { text: 'Mientras la estructura orgánica está sujeta al deterioro inevitable del tiempo, la conciencia manifiesta la capacidad de concebir nociones abstractas como el infinito y la eternidad. La hipótesis ontológica plantea que la experiencia consciente no es un simple subproducto biológico, sino un fenómeno capaz de desligarse de sus límites materiales inmediatos.', style: 'pointText' }
+                ]
+            }
+          ]]
+        },
+        layout: {
+          hLineWidth: () => 1,
+          vLineWidth: () => 1,
+          hLineColor: () => '#E2E8F0',
+          vLineColor: () => '#E2E8F0'
+        }
+      },
+
+      // Segundo cuadro de texto
+      {
+        style: 'pointBox',
+        table: {
+          widths: ['*'],
+          body: [[
+            {
+              fillColor: '#F7FAFC',
+              stack: [
+                { text: '2. Trascendencia a través de la Memoria e Información', style: 'pointTitle' },
+                { text: 'El ser se prolonga en el espacio-tiempo mediante la huella que deja en la realidad colectiva. A través del lenguaje, el arte y la transferencia de conocimiento, la esencia individual trasciende. En este ámbito hipotético, trascender no exige dimensiones místicas, sino lograr que el impacto de la existencia perdure en la posteridad.', style: 'pointText' }
+              ]
+            }
+          ]]
+        },
+        layout: {
+          hLineWidth: () => 1,
+          vLineWidth: () => 1,
+          hLineColor: () => '#E2E8F0',
+          vLineColor: () => '#E2E8F0'
+        }
+      },
+
     ],
     styles: {
       header: {
