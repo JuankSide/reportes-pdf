@@ -126,7 +126,7 @@ try {
           body: [[
             {
               fillColor: '#2B6CB0',
-              text: 'Documento generado automáticamente • Análisis • Node.js + pdfmake',
+              text: 'Reporte hecho de tipo Filosofico',
               color: '#FFFFFF',
               alignment: 'center',
               fontSize: 9,
