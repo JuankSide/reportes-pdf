@@ -34,11 +34,14 @@ app.get('/generar-pdf', (req, res) => {
       { text: '3. Proyección hacia Realidades Abstractas y lo Potencial', bold: true },
       { text: 'La capacidad de formular hipótesis sobre el universo y cuestionar la propia existencia sitúa al individuo en una búsqueda constante.\n\n' },
 
+      // Prueba para agregar un nuevo punto
+      { text: '4. Dimensión Ética y Responsabilidad Existencial', bold: true },
+      { text: 'La trascendencia no solo implica la persistencia de la memoria, sino la responsabilidad sobre el impacto moral y social de nuestras acciones en las futuras generaciones.\n\n' },
+
       { text: 'CONCLUSIÓN', fontSize: 12, bold: true, margin: [0, 5, 0, 5] },
       { text: 'En conclusión, la trascendencia hipotética del ser nos invita a comprender la existencia no como un hecho aislado, sino como un proceso dinámico.' }
     ]
   };
-
   // Crea el documento PDF
   const pdfDoc = pdfmake.createPdf(docDefinition);
 
